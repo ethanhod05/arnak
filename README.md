@@ -222,5 +222,4 @@ Arnak is IAM software: users govern access to API credentials they already own. 
 
 ---
 
-*Built by Ethan Hodgkin as an exploratory prototype — summer 2025.*
-*Excited about where agentic payments and compute markets are going.*
+*Built by Ethan Hod as an exploratory prototype — summer 2025.*
