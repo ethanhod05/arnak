@@ -15,7 +15,7 @@ Today, sharing AI API access means handing over a raw secret key. There is no co
 
 Arnak is my attempt to prototype what comes next: a system where compute credits can be **delegated, metered, transferred, and burned on-chain** — without the holder ever seeing the underlying key.
 
-This is not production software. It is a learning artifact — a working system I built to reason concretely about primitives that I believe will matter a great deal as agentic workflows become the default mode of AI interaction.
+This is not production software. It is a learning artifact, a working system I tried to build to reason concretely about primitives that I believe will matter a great deal as agentic workflows become the default mode of AI interaction.
 
 ---
 
